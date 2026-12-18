@@ -790,7 +790,7 @@
         container.innerHTML += `
           <div class="flex items-center gap-2">
             <span class="text-xs font-medium text-slate-500 w-12">Unit ${i}</span>
-            <input type="text" required value="${defaultCode}" placeholder="Kod / No. Siri Unit ${i}" class="extra-serial-input flex-1 px-3 py-2 rounded-lg border border-slate-200 bg-white text-sm font-mono focus:outline-none focus:ring-2 focus:ring-emerald-500/30 focus:border-emerald-500" />
+            <input type="text" required readonly value="${defaultCode}" placeholder="Kod / No. Siri Unit ${i}" class="extra-serial-input flex-1 px-3 py-2 rounded-lg border border-slate-200 bg-slate-100 text-slate-600 text-sm font-mono cursor-not-allowed focus:outline-none" />
           </div>
         `;
       }
